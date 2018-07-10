@@ -1,6 +1,6 @@
 # Creating a City Building Game with SFML Part 1: State Manager
 
-Get started with this tutorial series [here](home.md) !
+Get started with this tutorial series [here](https://github.com/dbMansfield/citybuilder/wiki) !
 
 Let's begin! The core of almost any game is a state manager, which unsurprisingly handles each of the states the game can be in (e.g. the main menu, the game world, or the options menu).
 
@@ -170,7 +170,7 @@ Make the state manager, and then start the loop, trivial! We'll be back later to
 
 Part 1: State Manager
 
-* [Home](home.md)
+* [Home](https://github.com/dbMansfield/citybuilder/wiki)
 * [Part 2: The First State](2.md)
 * [Part 3: Textures and Animations](3.md)
 * [Part 4: Tiles](4.md)
